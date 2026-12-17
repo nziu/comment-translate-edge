@@ -54,7 +54,7 @@ jobs:
       - name: Publish to Visual Studio Marketplace
         run: |
           VSIX_PATH="$(node -e "const p=require('./package.json'); console.log(\`release/\${p.name}-\${p.version}.vsix\`)")"
-          pnpm exec vsce publish --oidc -i "$VSIX_PATH"
+          pnpm exec vsce publish --oidc --skip-duplicate -i "$VSIX_PATH"
 
       - name: Upload VSIX to GitHub Release
         if: startsWith(github.ref, 'refs/tags/v')

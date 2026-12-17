@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.0.2
+
+- Add GitHub repository metadata and automated publishing via GitHub Actions (OIDC).
+
 ## 0.0.1
 
 - Initial release.
