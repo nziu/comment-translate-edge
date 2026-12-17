@@ -1,0 +1,31 @@
+# Editor / VCS / CI files
+.vscode/**
+.vscode-test/**
+.vscodeignore
+.git/**
+.gitignore
+.github/**
+**/.DS_Store
+
+# Sources and tooling
+src/**
+scripts/**
+eslint.config.*
+**/tsconfig.json
+**/*.ts
+pnpm-lock.yaml
+pnpm-workspace.yaml
+package-lock.json
+yarn.lock
+
+# Dependencies (the extension has no runtime dependencies)
+node_modules/**
+
+# Tests, source maps and packaging artifacts
+dist/test/**
+**/*.map
+release/**
+*.vsix
+
+# Icon source (the packaged PNG is kept)
+image/icon.svg

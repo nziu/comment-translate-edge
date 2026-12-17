@@ -1,0 +1,9 @@
+{
+  "displayName": "Comment Translate Edge",
+  "description": "Comment Translate 的免费 Edge 翻译源，无需 API Key。",
+  "translateTitle": "Edge Translate",
+  "untrustedWorkspacesDescription": "翻译会将选中的文本发送给微软服务器。在非信任工作区中默认禁用，除非在用户设置中启用 edgeTranslate.allowInUntrustedWorkspaces。",
+  "configurationTitle": "Edge Translate",
+  "timeoutSecondsDescription": "单次翻译请求的超时时间（秒）。",
+  "allowInUntrustedWorkspacesDescription": "允许在非信任工作区（Restricted Mode）中发送翻译请求。翻译会将选中的文本发送给微软服务器。"
+}

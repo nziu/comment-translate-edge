@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="20" y1="16" x2="236" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1e9bff"/>
+      <stop offset="0.52" stop-color="#0770dc"/>
+      <stop offset="1" stop-color="#0a9982"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(74 52) rotate(46) scale(150 116)">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#042254" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#bg)"/>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#glow)"/>
+  <rect x="9.5" y="9.5" width="237" height="237" rx="54.5" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="3"/>
+
+  <!-- Bottom code comment lines (hovered line highlighted) -->
+  <rect x="44" y="188" width="128" height="14" rx="7" fill="#ffffff" fill-opacity="0.92"/>
+  <rect x="44" y="211" width="88" height="12" rx="6" fill="#ffffff" fill-opacity="0.38"/>
+
+  <!-- Floating hover tooltip with downward pointer -->
+  <g filter="url(#shadow)">
+    <path d="M58 34 H198 C212.359 34 224 45.641 224 60 V132 C224 146.359 212.359 158 198 158 H122 L106 176 C103.5 178.8 99.1 178.8 96.6 176 L80.6 158 H58 C43.641 158 32 146.359 32 132 V60 C32 45.641 43.641 34 58 34 Z" fill="#ffffff"/>
+  </g>
+
+  <!-- Tooltip translation content (centered in y=34..158, center=96) -->
+  <text x="77" y="122" font-family="DejaVu Sans, Segoe UI, sans-serif" font-weight="700" font-size="70" fill="#0b4fc4" text-anchor="middle">A</text>
+  <text x="179" y="117" font-family="Noto Sans CJK SC, Noto Sans CJK TC, sans-serif" font-weight="700" font-size="58" fill="#0a8f78" text-anchor="middle">文</text>
+
+  <!-- Swap arrows -->
+  <g fill="none" stroke="#3b78c2" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M115 86H140"/>
+    <path d="M132 78L140 86L132 94"/>
+    <path d="M141 106H116"/>
+    <path d="M124 98L116 106L124 114"/>
+  </g>
+</svg>

@@ -1,0 +1,96 @@
+{
+  "name": "comment-translate-edge",
+  "displayName": "%displayName%",
+  "description": "%description%",
+  "version": "0.0.1",
+  "publisher": "nziu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nziu/comment-translate-edge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nziu/comment-translate-edge/issues"
+  },
+  "homepage": "https://github.com/nziu/comment-translate-edge#readme",
+  "icon": "image/icon.png",
+  "engines": {
+    "vscode": "^1.92.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "translateSource",
+    "comment translate",
+    "edge",
+    "edge translate",
+    "microsoft translate",
+    "free",
+    "翻译",
+    "注释",
+    "翻訳"
+  ],
+  "activationEvents": [],
+  "main": "./dist/extension.js",
+  "extensionKind": [
+    "ui"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": "limited",
+      "description": "%untrustedWorkspacesDescription%",
+      "restrictedConfigurations": [
+        "edgeTranslate.timeoutSeconds",
+        "edgeTranslate.allowInUntrustedWorkspaces"
+      ]
+    },
+    "virtualWorkspaces": true
+  },
+  "extensionDependencies": [
+    "intellsmi.comment-translate"
+  ],
+  "contributes": {
+    "configuration": {
+      "title": "%configurationTitle%",
+      "type": "object",
+      "properties": {
+        "edgeTranslate.timeoutSeconds": {
+          "type": "number",
+          "default": 15,
+          "minimum": 1,
+          "markdownDescription": "%timeoutSecondsDescription%"
+        },
+        "edgeTranslate.allowInUntrustedWorkspaces": {
+          "type": "boolean",
+          "default": false,
+          "markdownDescription": "%allowInUntrustedWorkspacesDescription%"
+        }
+      }
+    },
+    "translates": [
+      {
+        "translate": "edge",
+        "title": "%translateTitle%"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "pnpm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "eslint src scripts eslint.config.mjs",
+    "test": "pnpm run compile && pnpm run lint && node --test dist/test/edgeCore.test.js",
+    "package": "node scripts/package.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^20.19.0",
+    "@types/vscode": "1.92.0",
+    "@vscode/vsce": "^4.1.1",
+    "comment-translate-manager": "^0.0.5",
+    "eslint": "^10.17.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.76.0"
+  }
+}

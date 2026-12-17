@@ -1,0 +1,9 @@
+{
+  "displayName": "Comment Translate Edge",
+  "description": "Free Edge translation source for Comment Translate. No API key required.",
+  "translateTitle": "Edge Translate",
+  "untrustedWorkspacesDescription": "Translation sends selected text to Microsoft servers. Disabled in untrusted workspaces unless edgeTranslate.allowInUntrustedWorkspaces is enabled in user settings.",
+  "configurationTitle": "Edge Translate",
+  "timeoutSecondsDescription": "Timeout for a single translation request, in seconds.",
+  "allowInUntrustedWorkspacesDescription": "Allow translation in untrusted workspaces (Restricted Mode). Translation sends selected text to Microsoft servers."
+}
